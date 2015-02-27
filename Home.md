@@ -1,4 +1,4 @@
-Welcome to the WPXMLAggregator Wiki
+Welcome to the WPREAP (WordPress Real Estate Aggregator Plugin) Wiki
 
 Author: Marco Lombardini  
 Author URI: http://marcolombardini.com  
