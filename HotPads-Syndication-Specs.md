@@ -1,0 +1,33 @@
+Welcome to the WPREAP  (WordPress Real Estate Aggregator Plugin) wiki!  
+Author: Marco Lombardini  
+Author URI: http://marcolombardini.com  
+Version: Beta .1  
+Version Date: 2/26/15
+
+## Notes and Uses: Syndicating XML 
+
+Every aggregator has different XML Specifications, each feed has required information necessary for the aggregator to populate their sites. 
+
+For instance: 
+
+HotPads requires the following elements in order to accept feeds. 
+
+`
+StreetAddress/> 
+<UnitNumber/>  
+<City/>  
+<State/>  
+<Zip/>  
+</Location>  
+<ListingDetails>  
+<Status/>  
+<Price/>  
+<PropertyType/>  
+<Bedrooms/>  
+<Bathrooms/>  
+<EmailAddress/>  
+<BrokerPhone/>`
+
+Make sure to have these elements in your template in order to process the XML file properly for acceptance.
+
+For more information check out the [HotPads Feed Guide (PDF)](http://files.hotpads.com/+guides/RentalListingsFeedGuide.pdf)
