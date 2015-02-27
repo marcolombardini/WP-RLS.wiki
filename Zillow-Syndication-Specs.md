@@ -1,4 +1,4 @@
-Welcome to the wpxml2aggregator wiki!  
+Welcome to the WPREAP wiki!  
 Author: Marco Lombardini  
 Author URI: http://marcolombardini.com  
 Version: Beta .1  
