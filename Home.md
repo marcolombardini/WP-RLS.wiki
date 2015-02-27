@@ -17,6 +17,7 @@ Zillow
 StreetEasy (NYC Only)  
 HotPads  
 Trulia    
+Trovit      
 Zumper (Coming Soon)   
 Postlets (Coming Soon) 
 PadMapper (Coming Soon)      
