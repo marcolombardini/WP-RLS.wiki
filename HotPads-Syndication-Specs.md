@@ -4,7 +4,7 @@ Author URI: http://marcolombardini.com
 Version: Beta .1  
 Version Date: 2/26/15
 
-## Notes and Uses: Syndicating XML 
+## Notes and Uses: Syndicating Feeds    
 
 Every aggregator has different XML Specifications, each feed has required information necessary for the aggregator to populate their sites. 
 
