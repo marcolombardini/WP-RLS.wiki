@@ -13,20 +13,22 @@ For instance:
 HotPads requires the following elements in order to accept feeds. 
 
 `
-StreetAddress/> 
-<UnitNumber/>  
-<City/>  
-<State/>  
-<Zip/>  
-</Location>  
-<ListingDetails>  
-<Status/>  
-<Price/>  
-<PropertyType/>  
-<Bedrooms/>  
-<Bathrooms/>  
-<EmailAddress/>  
-<BrokerPhone/>`
+<Company id ="company123">    
+<city>     
+<state>    
+<unit>    
+<city>    
+<state>    
+<zip>   
+<lastUpdated>   
+<street hide="true">  
+<lastUpdated>     
+<price>   
+<Bedrooms/>   
+<numFullBaths>       
+<numHalfBaths>     
+<contactEmail>      
+<contactPhone>`
 
 Make sure to have these elements in your template in order to process the XML file properly for acceptance.
 
