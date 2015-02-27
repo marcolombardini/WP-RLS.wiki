@@ -10,7 +10,9 @@ Every aggregator has different XML Specifications, each feed has required inform
 
 For instance: 
 
-HotPads requires the following elements in order to accept feeds. 
+Note: They only accept Rentals with two different categories for each.   
+
+HotPads requires the following elements in order to accept feeds.  
 
 `
 <Company id ="company123">    
