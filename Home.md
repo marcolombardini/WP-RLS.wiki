@@ -16,11 +16,12 @@ Are you a theme developer or real estate professional and want to test out the p
 Zillow   
 StreetEasy (NYC Only)  
 HotPads  
+**Current aggregators coming soon:**     
 Trulia (Coming Soon)        
 Trovit (Coming Soon)          
 Zumper (Coming Soon)   
-Postlets (Coming Soon) 
-PadMapper (Coming Soon)   
+Postlets (Coming Soon)    
+PadMapper (Coming Soon)     
 **Current aggregators on the list:**                   
 Renthop (On the List)       
 NYTimes (On the List)     
