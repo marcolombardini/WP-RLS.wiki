@@ -1,4 +1,4 @@
-Welcome to the WPREAP wiki!  
+Welcome to the WPREAP  (WordPress Real Estate Aggregator Plugin) wiki!  
 Author: Marco Lombardini  
 Author URI: http://marcolombardini.com  
 Version: Beta .1  
