@@ -29,3 +29,5 @@ StreetAddress/>
 <BrokerPhone/>`
 
 Make sure to have these elements in your template in order to process the XML file properly for acceptance.
+
+For more information visit: [Zillow Feed Guide (PDF)](http://www.zillow.com/static/pdf/feeds/ZillowBrokerFeedsTechnicalSpecV1.0.17.pdf)
