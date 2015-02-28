@@ -24,7 +24,8 @@ Postlets (Coming Soon)
 PadMapper (Coming Soon)     
 **Current aggregators on the list:**                   
 Renthop (On the List)       
-NYTimes (On the List)     
+NYTimes (On the List)  
+Apartable (On the List)       
 Home.com (On the List)    
 
 Please check the WREAP Wiki for information on Syndicators such as Zillow and HotPads and additonal requirements for feed acceptance.     
