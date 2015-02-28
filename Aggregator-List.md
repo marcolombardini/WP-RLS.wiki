@@ -17,6 +17,6 @@ Below is a list of aggregators that accept listing feeds for syndication
 1. LiveLovely (Free)     
 
 
-##Have some others? Please list them below::
+Have some others? Please let me know so I can add them to the list.
 
 
