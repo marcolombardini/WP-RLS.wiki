@@ -13,7 +13,7 @@ For instance:
 Zillow requires the following elements in order to accept feeds. 
 
 `
-StreetAddress/> 
+<StreetAddress/> 
 <UnitNumber/>  
 <City/>  
 <State/>  
