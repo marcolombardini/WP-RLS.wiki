@@ -16,7 +16,8 @@ Are you a theme developer or real estate professional and want to test out the p
 Zillow   
 StreetEasy (NYC Only)  
 HotPads  
-**Current aggregators coming soon:**     
+**Current aggregators coming soon:**  
+RadPad (Coming Soon)       
 Trulia (Coming Soon)        
 Trovit (Coming Soon)          
 Zumper (Coming Soon)   
