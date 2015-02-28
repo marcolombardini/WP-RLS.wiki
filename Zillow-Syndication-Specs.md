@@ -10,7 +10,7 @@ Every aggregator has different XML Specifications, each feed has required inform
 
 For instance: 
 
-Zillow requires the following elements in order to accept feeds. 
+Zillow requires the following minimum elements in order to accept feeds. 
 
 `
 <StreetAddress/> 
