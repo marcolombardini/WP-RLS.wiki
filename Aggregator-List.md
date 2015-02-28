@@ -1,5 +1,5 @@
 ##List of Aggregators     
-Below is a list of aggregators that accept listing feeds    
+Below is a list of aggregators that accept listing feeds for syndication        
 
 1. Zillow (Free)     
 1. StreetEasy (Free/Exclusives Only)    
@@ -15,5 +15,8 @@ Below is a list of aggregators that accept listing feeds
 1. Apartable (Paid)    
 1. Home.com (Free)   
 1. LiveLovely (Free)     
+
+
+##Have some others? Please list them below::
 
 
