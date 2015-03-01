@@ -1,4 +1,4 @@
-Welcome to the WPREAP (WordPress Real Estate Aggregator Plugin) Wiki
+Welcome to the wpREAP (WordPress Real Estate Aggregator Plugin) Wiki
 
 Author: Marco Lombardini  
 Author URI: http://marcolombardini.com  
@@ -29,4 +29,4 @@ NYTimes (On the List)
 Apartable (On the List)       
 Home.com (On the List)    
 
-Please check the WREAP Wiki for information on Syndicators such as Zillow and HotPads and additonal requirements for feed acceptance.     
+Please check the Wiki for information on Syndicators such as Zillow and HotPads and additonal requirements for feed acceptance.     
