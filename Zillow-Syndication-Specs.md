@@ -1,4 +1,4 @@
-Welcome to the wpREAP  (WordPress Real Estate Aggregator Plugin) wiki!  
+Welcome to the WP-RLS Plugin Wiki   
 Author: Marco Lombardini  
 Author URI: http://marcolombardini.com  
 Version: Beta .1  
