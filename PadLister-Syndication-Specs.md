@@ -1,4 +1,4 @@
-Welcome to the WP-RLS WordPress Real Estate Listings Syndicator Plugin Wiki
+Welcome to the WP-RLS Plugin Wiki    
 Author: Marco Lombardini  
 Author URI: http://marcolombardini.com  
 Version: Beta .1  
