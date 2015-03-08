@@ -12,7 +12,7 @@ For instance:
 
 Note: They only accept exclusive listings.
 
-HotPads requires the following elements in order to accept feeds.
+LiveLovely requires the following elements in order to accept feeds.
 
 
 Management: Not Required
