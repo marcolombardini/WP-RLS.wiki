@@ -31,3 +31,7 @@ Zillow requires the following minimum elements in order to accept feeds.
 Make sure to have these elements in your template in order to process the XML file properly for acceptance.
 
 For more information check out the [Zillow Feed Guide (PDF)](http://www.zillow.com/static/pdf/feeds/ZillowBrokerFeedsTechnicalSpecV1.0.17.pdf)
+
+2015 Updated feed Specs
+
+(http://www.zillow.com/static/pdf/feeds/ZillowBrokerFeedsTechnicalSpecV1.0.18.pdf)
