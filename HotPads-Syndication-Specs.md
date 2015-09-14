@@ -34,4 +34,6 @@ HotPads requires the following elements in order to accept feeds.
 
 Make sure to have these elements in your template in order to process the XML file properly for acceptance.
 
+Hotpads updated Feed Specs [HotPads 2015 Feed Guide (PDF)](https://filenet.hotpads.com/+guides/RentalListingsFeedGuide.pdf)
+
 For more information check out the [HotPads Feed Guide (PDF)](http://files.hotpads.com/+guides/RentalListingsFeedGuide.pdf)
