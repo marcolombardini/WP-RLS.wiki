@@ -1,4 +1,4 @@
-<?xml version="1.0"?>
+``<?xml version="1.0"?>
 
 <rdf:RDF xmlns="http://purl.org/rss/1.0/"
          xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -90,4 +90,4 @@ ShWxFV1XR9pQUKWYVKzxhxJnmG4dqZnnfEMcrqcUYHF5zhuD/qWIjPM55ZjpYmlhP7WoUV7OnQwl
 KtzUqlWXO6fPTShiZVHiP//Z
     </cl:image>
   </item>
-</rdf:RDF>
+</rdf:RDF>``
