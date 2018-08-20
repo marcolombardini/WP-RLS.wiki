@@ -1,10 +1,10 @@
-``<?xml version="1.0"?>
+``<?xml version="1.0"?>``
 
-<rdf:RDF xmlns="http://purl.org/rss/1.0/"
-         xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-         xmlns:cl="http://www.craigslist.org/about/cl-bulk-ns/1.0">
+``<rdf:RDF xmlns="http://purl.org/rss/1.0/"``
+        `` xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"``
+        `` xmlns:cl="http://www.craigslist.org/about/cl-bulk-ns/1.0">``
 
-  <channel>
+  ``<channel>``
     <items>
       <rdf:li rdf:resource="NYCBrokerHousingSample1"/>
       <rdf:li rdf:resource="NYCBrokerHousingSample2"/>
