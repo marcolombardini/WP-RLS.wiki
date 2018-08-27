@@ -3,3 +3,5 @@ UK - **Rightmove Feed url:** [here](https://media.rightmove.co.uk/ps/pdf/guides/
 **Craigslist Feed url:** [here](https://www.craigslist.org/about/bulk_posting_interface#sample_client)
 
 **RentLinx Feed url:** [here](https://www.rentlinx.com/docs/datalinx)
+
+**Trulia Feed url:** [here](http://static.trulia-cdn.com/resources/TruliaDevGuide.pdf)
