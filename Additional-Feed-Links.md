@@ -5,3 +5,5 @@ UK - **Rightmove Feed url:** [here](https://media.rightmove.co.uk/ps/pdf/guides/
 **RentLinx Feed url:** [here](https://www.rentlinx.com/docs/datalinx)
 
 **Trulia Feed url:** [here](http://static.trulia-cdn.com/resources/TruliaDevGuide.pdf)
+
+**Apartments.com Feed url:** [here](http://costaradvertise.cloudapp.net/docs/default-source/hosting-link-pdf/xml.pdf?sfvrsn=2)
