@@ -13,7 +13,7 @@ Below is a list of aggregators that accept listing feeds for syndication
 1. Renthop (Paid)  
 1. NYTimes (Paid)  
 1. Apartable (Paid)    
-1. Home.com (Free)   
+1. Homes.com (Free)   
 1. LiveLovely (Free)     
 
 
