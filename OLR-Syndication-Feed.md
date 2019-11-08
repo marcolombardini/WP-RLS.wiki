@@ -6,6 +6,7 @@ XML Specification
 v0.5.2 Modified 10/05/2017
 Document Status: Open
 
+Page located at: [https://docs.google.com/document/d/14fKuVlyo8ZJMqczKgdSMCwN2ILRGMJfaLp4iVqFRWWY/mobilebasic](https://docs.google.com/document/d/14fKuVlyo8ZJMqczKgdSMCwN2ILRGMJfaLp4iVqFRWWY/mobilebasic)
 
 `<?xml version="1.0" encoding="utf-8" ?>`<br>
 `<properties>`<br>
